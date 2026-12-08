@@ -1,0 +1,10 @@
+{
+  "bases": {
+    "wiser": "6f5623a04b8752a49a5647ae5c6bdc4c633d075a"
+  },
+  "files": 11,
+  "format": 1,
+  "plugin": "non-profit",
+  "shiplist": "af13531c838579683d0afee337a260530ac6797e",
+  "source_commit": "379bad5006946b31d4c38c1936492be0973c36a2"
+}
